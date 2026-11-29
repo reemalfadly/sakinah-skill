@@ -1,0 +1,13 @@
+{
+  "name": "sakinah-skill",
+  "owner": { "name": "iconReem" },
+  "metadata": { "description": "Sakinah: Islamic UI design templates for Claude Code" },
+  "plugins": [
+    {
+      "name": "sakinah-skill",
+      "source": "./",
+      "description": "Sakinah by iconReem: short questions, then Islamic landing pages, prayer times, verse cards, carousels and reels in the Sakinah identity, with strict religious-content rules.",
+      "version": "1.2.1"
+    }
+  ]
+}
