@@ -18,7 +18,7 @@
 
 ## 🎬 شاهد الإضافة
 
-[![فيديو تعريفي بإضافة سكينة](docs/media/video-poster.jpg)](docs/media/sakinah-demo.mp4)
+[![فيديو تعريفي بإضافة سكينة](docs/media/video-poster.jpg)](https://reemalfadly.github.io/sakinah-skill/media/sakinah-demo.mp4)
 
 فيديو مدته 40 ثانية يعرض ما في الإضافة: الأسئلة القصيرة، والقوالب، ومولّد بطاقات الآيات، ومولّد الكاروسيل، وتصدير الريل. اضغط على الصورة لتشغيله.
 
