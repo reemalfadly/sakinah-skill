@@ -1,0 +1,24 @@
+iconReem Gift License, v1.0
+ترخيص هدية iconReem، الإصدار 1.0
+
+Copyright (c) 2026 Reem Al-Fadhli (iconReem) / م. ريم الفضلي. All rights reserved except as granted below.
+
+1. Grant / المنح. You may use, copy and modify the original parts of this package (the skill text, commands, templates' design and code, the verse-card generator's code, and the example files) for personal and commercial projects, free of charge, worldwide.
+   يحق لك استعمال الأجزاء الأصلية من الحزمة ونسخها وتعديلها في مشاريعك الشخصية والتجارية مجانًا.
+
+2. Not allowed / غير مسموح.
+   - Reselling or redistributing the package itself (or a lightly modified copy) as a stand-alone product.
+   - Removing the copyright notice from the package files.
+   - Presenting the package as your own work, or implying endorsement by the author.
+   - إعادة بيع الحزمة نفسها أو نسخة معدلة تعديلًا طفيفًا كمنتج مستقل، وحذف إشعار الحقوق من ملفات الحزمة، ونسبتها لنفسك أو الإيحاء بتزكية صاحبتها.
+
+3a. The Sakinah lockup (the golden-mosque app icon with the word «سكينة» beneath it, in templates/assets and .claude-plugin/icon.png) may be used freely, as long as it always appears as the full lockup: the icon together with the word «سكينة» below it, so that every use advertises the Sakinah app. It is NOT permitted to use the icon alone, to remove or alter the word, or to use the lockup as the logo of another product. You may add your own logo beside it.
+    يُسمح باستعمال شعار سكينة (lockup: أيقونة المسجد الذهبي وتحتها كلمة «سكينة») بحرية بشرط أن يظهر دائمًا وحدةً كاملة: الأيقونة وتحتها الكلمة، فيكون كل استعمال إعلانًا لتطبيق سكينة. يُمنع استعمال الأيقونة وحدها، وحذف الكلمة أو تغييرها، واستعمال الشعار شعارًا لمنتج آخر. ويمكن إضافة شعارك بجانبه.
+
+3. Third-party material is NOT covered by this license and keeps its own terms / المواد الخارجية لا يشملها هذا الترخيص وتبقى بشروطها:
+   - Fonts IBM Plex Sans Arabic and Amiri: SIL Open Font License 1.1 (licenses/*.txt).
+   - The two example verses (Ayat al-Kursi, Surat al-Ikhlas): Uthmani text of the Tanzil Project, https://tanzil.net, CC BY 3.0 (attribution required, the text must not be changed; notice in licenses/tanzil-notice.txt).
+   See LICENSE-NOTES.md.
+
+4. No warranty / لا ضمان. The package is provided "as is". Religious content must be reviewed by a qualified human before publication; the author is not liable for its use.
+   الحزمة «كما هي» دون ضمان، والمحتوى الديني يُراجع بشريًا قبل النشر.

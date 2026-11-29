@@ -1,0 +1,22 @@
+{
+  "name": "sakinah-skill",
+  "displayName": "سكينة: مهارة الواجهات الإسلامية",
+  "version": "1.2.1",
+  "description": "سكينة: مهارة وقوالب HTML ومولّدا بطاقات وكاروسيل وتصدير ريل إلى MP4 ونموذج اختيار بصري لتصميم واجهات إسلامية ومنشورات السوشال بهوية مخملية تركوازية وذهبية، مع قواعد صارمة للمحتوى الديني. | Sakinah Skill: a skill, ready HTML templates, offline verse-card and carousel generators, a reel-to-MP4 exporter and a visual brief form for designing Islamic interfaces, with strict religious-content rules.",
+  "author": {
+    "name": "م. ريم الفضلي · iconReem"
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "sakinah",
+    "islamic-design",
+    "arabic",
+    "rtl",
+    "adhkar",
+    "prayer-times",
+    "quran",
+    "design-system",
+    "carousel",
+    "reel"
+  ]
+}

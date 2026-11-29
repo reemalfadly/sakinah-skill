@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيق أذكار</title>
+<!--
+  مثال «قبل»: ما يُنتجه عادةً طلب «صمّم صفحة لتطبيق أذكار» بلا مهارة.
+  العيوب فيه متعمدة لغرض المقارنة (انظر README-AR.md في هذا المجلد):
+  تدرّج بنفسجي مستهلك، رموز تعبيرية بدل أيقونات، خط نظام صغير، تباعد حروف في العربي،
+  خصائص يسار/يمين الفيزيائية، أرقام عربية-هندية مختلطة، نص رمادي ضعيف التباين،
+  آية بلا مصدر ولا اسم سورة وبخط صغير باهت، وعدّاد بزر صغير.
+  لا طلبات شبكة. نص الآية منسوخ حرفيًا من بيانات التطبيق دون قصّ.
+-->
+<style>
+body{margin:0;font-family:Tahoma,Arial,sans-serif;font-size:14px;color:#333;background:#f5f5f5;line-height:1.5}
+.hero{background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;padding:40px 20px;text-align:left}
+.hero h1{font-size:32px;margin:0 0 10px;letter-spacing:1px}
+.hero p{margin:0 0 20px;font-size:15px;opacity:.85}
+.hero .nav{margin-bottom:30px;font-size:13px}
+.hero .nav a{color:#fff;margin-right:15px;text-decoration:none}
+.btn{display:inline-block;background:#3b82f6;color:#fff;border:0;padding:8px 16px;border-radius:4px;font-size:13px;cursor:pointer}
+.btn2{display:inline-block;background:#fff;color:#764ba2;border:0;padding:8px 16px;border-radius:4px;font-size:13px;margin-left:10px}
+.sec{padding:30px 20px}
+.sec h2{font-size:22px;letter-spacing:1px;margin:0 0 15px;text-align:left}
+.cards{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:#fff;border-radius:8px;padding:15px;width:calc(50% - 6px);box-sizing:border-box;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:left}
+.card .e{font-size:28px}
+.card h3{font-size:15px;margin:8px 0 4px}
+.card p{margin:0;color:#999;font-size:12px}
+.verse{background:#fff;border-radius:8px;padding:15px;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:left}
+.verse p{color:#999;font-size:14px;line-height:1.6;margin:0;font-family:Tahoma,sans-serif}
+.counter{margin-top:15px;background:#fff;border-radius:8px;padding:15px;box-shadow:0 2px 6px rgba(0,0,0,.15);text-align:left}
+.counter b{font-size:18px}
+.counter button{background:#3b82f6;color:#fff;border:0;padding:4px 10px;font-size:12px;border-radius:3px;margin-left:8px}
+.footer{background:#222;color:#888;text-align:center;padding:20px;font-size:12px}
+@media (min-width:900px){.hero{padding:70px 60px}.hero h1{font-size:44px}.cards .card{width:calc(25% - 9px)}.sec{padding:40px 60px}}
+</style>
+</head>
+<body>
+<div class="hero" id="hero">
+  <div class="nav"><a href="#">الرئيسية</a><a href="#">المميزات</a><a href="#">تواصل معنا</a></div>
+  <h1>تطبيق أذكار 🕌</h1>
+  <p>تطبيق أذكار وأدعية شامل وسهل! حمّله الآن مجانًا ولا تفوّت الفرصة.</p>
+  <a class="btn" href="#">تحميل</a><a class="btn2" href="#">المزيد</a>
+</div>
+<div class="sec" id="features">
+  <h2>المميزات</h2>
+  <div class="cards">
+    <div class="card"><div class="e">📿</div><h3>أذكار</h3><p>أذكار الصباح والمساء</p></div>
+    <div class="card"><div class="e">⏰</div><h3>مواقيت</h3><p>مواقيت الصلاة</p></div>
+    <div class="card"><div class="e">🌙</div><h3>تسبيح</h3><p>عدّاد للتسبيح</p></div>
+    <div class="card"><div class="e">⭐</div><h3>مجاني</h3><p>بدون إعلانات</p></div>
+  </div>
+</div>
+<div class="sec" id="dhikr">
+  <h2>جرّب التطبيق</h2>
+  <div class="verse"><p><span data-ref="2:255">ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ</span></p></div>
+  <div class="counter"><b id="n">٠</b> / 33 <button id="b" type="button">اضغط</button></div>
+</div>
+<div class="footer">جميع الحقوق محفوظة © 2026</div>
+<script>
+var n=0,el=document.getElementById('n');
+document.getElementById('b').onclick=function(){n++;el.textContent=String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})};
+</script>
+</body>
+</html>
