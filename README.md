@@ -49,11 +49,9 @@
 
 <img src="examples/carousel-5-slides.jpg" alt="خمس شرائح كاروسيل بهوية سكينة">
 
-### قبل وبعد: «صمّم صفحة لتطبيق أذكار»
+### صفحة تطبيق أذكار صمّمتها الإضافة
 
-| بدون سكينة | مع سكينة |
-|---|---|
-| <img src="examples/1-before-mobile-hero.png" width="300" alt="تصميم عام قبل الإضافة"> | <img src="examples/1-after-mobile-hero.png" width="300" alt="التصميم بعد الإضافة"> |
+<img src="examples/1-after-mobile-hero.png" width="320" alt="صفحة هبوط لتطبيق أذكار بهوية سكينة وخط IBM Plex Sans Arabic">
 
 مزيد من الأمثلة في مجلد [`examples`](examples).
 
