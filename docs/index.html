@@ -500,7 +500,7 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
   <div class="wrap">
     <a class="brand" href="#main" aria-label="سكينة، أول الصفحة"><img src="assets/icon-96.webp" width="36" height="36" alt=""><span>سكينة</span></a>
     <nav class="menu" aria-label="أقسام الصفحة">
-      <a href="#outputs">المخرجات</a><a href="#receive">طريقة الاستخدام</a><a href="#app">التطبيق</a><a href="#req">المتطلبات</a><a href="#faq">الأسئلة</a>
+      <a href="#outputs">المخرجات</a><a href="#receive">طريقة الاستخدام</a><a href="#app">التطبيق</a><a href="#faq">الأسئلة</a>
     </nav>
     <a class="btn btn-gold btn-sm" href="#register"><span class="lbl">سجّل بريدك</span></a>
   </div>
@@ -674,14 +674,14 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
   <div class="wrap">
     <p class="kicker rv">طريقة الاستخدام</p>
     <h2 id="getT" class="rv">سجّل بريدك، وتصلك الإضافة فورًا</h2>
-    <p class="sec-lead rv">تصلك الإضافة على بريدك بعد التسجيل مباشرة، ثم تركّبها على جهازك عبر <bdi>Claude Code</bdi> بهذه الخطوات.</p>
+    <p class="sec-lead rv">تصلك الإضافة على بريدك فور التسجيل، وتثبيتها خطوة واحدة.</p>
     <div class="rv" style="margin:0 0 28px;display:flex"><a class="btn btn-gold" style="width:auto" href="#register"><span class="lbl">سجّل بريدك واستلم الإضافة</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
 
     <div class="how">
       <ol class="steps">
-        <li class="step rv"><h3>ركّب الإضافة</h3><p>تُركَّب على جهازك عبر <bdi>Claude Code</bdi>، وتعليمات التركيب في ملف <bdi>README</bdi> المرفق.</p></li>
-        <li class="step rv" style="--d:.05s"><h3>اطلب من <bdi>Claude</bdi></h3><p>اكتب مثلًا «صمّم صفحة لتطبيق أذكار»، أو استخدم أحد الأوامر الأربعة.</p></li>
-        <li class="step rv" style="--d:.1s"><h3>أجب عن أسئلة قصيرة</h3><p>الثيم والمقاس والجمهور، ثم يبدأ <bdi>Claude</bdi> التصميم مباشرة.</p></li>
+        <li class="step rv"><h3>نزّل الإضافة</h3><p>من رسالة البريد التي تصلك بعد التسجيل.</p></li>
+        <li class="step rv" style="--d:.05s"><h3>قل لـ <bdi>Claude Code</bdi>: «ثبّت هذه الإضافة وشغّلها»</h3><p>ويتولى التثبيت عنك.</p></li>
+        <li class="step rv" style="--d:.1s"><h3>اطلب تصميمك</h3><p>مثلًا «صمّم صفحة لتطبيق أذكار».</p></li>
       </ol>
       <div class="chat rv" id="chat" aria-label="مثال توضيحي لسير الأسئلة">
         <div class="chat-bar"><b><bdi>Claude Code</bdi> · مثال</b><span>سكينة</span></div>
@@ -746,28 +746,14 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
   </div>
 </section>
 
-<!-- ================= المتطلبات ================= -->
-<section class="sec" id="req" aria-labelledby="reqT">
-  <div class="wrap">
-    <p class="kicker rv">بصراحة</p>
-    <h2 id="reqT" class="rv">ما الذي تحتاجه لتشغيل الإضافة؟</h2>
-    <ul class="req-list">
-      <li class="main rv"><span class="tag">مطلوب</span><div><h3><bdi>Claude Code</bdi> واشتراك <bdi>Claude</bdi> مدفوع</h3><p>تعمل الإضافة داخل <bdi>Claude Code</bdi> فقط. وبحسب توثيق <bdi>Anthropic</bdi> يحتاج <bdi>Claude Code</bdi> إلى خطة مدفوعة، والباقة المجانية في <bdi>claude.ai</bdi> لا تشمله.</p></div></li>
-      <li class="rv" style="--d:.05s"><span class="tag">للريل فقط</span><div><h3><bdi>Node</bdi> و<bdi>Chrome</bdi> و<bdi>ffmpeg</bdi></h3><p>لتصدير ريل بصيغة MP4 تثبّتها بنفسك على جهازك. وبدونها يبقى لديك ملف HTML.</p></div></li>
-      <li class="rv" style="--d:.1s"><span class="tag">اختيارية</span><div><h3>الإضافة ليست شرطًا للتجربة</h3><p>لا يحتاج التطبيق شيئًا مما سبق. يمكنك التسجيل وتجربة التطبيق بدون الإضافة.</p></div></li>
-    </ul>
-  </div>
-</section>
-
 <!-- ================= الأسئلة ================= -->
 <section class="sec" id="faq" aria-labelledby="faqT">
   <div class="wrap">
     <p class="kicker rv">الأسئلة</p>
     <h2 id="faqT" class="rv">أسئلة قصيرة وأجوبتها</h2>
     <div class="faq rv">
-      <details><summary><span>ما الذي أحتاجه لتشغيل الإضافة؟</span></summary><p class="ans"><bdi>Claude Code</bdi> واشتراك <bdi>Claude</bdi> مدفوع. وبحسب توثيق <bdi>Anthropic</bdi>، الباقة المجانية في <bdi>claude.ai</bdi> لا تشمل <bdi>Claude Code</bdi>.</p></details>
       <details><summary><span>كيف أحصل على الإضافة؟</span></summary><p class="ans">سجّل بريدك في هذه الصفحة، فتصلك رسالة فيها الإضافة وطريقة تثبيتها فورًا. وإن لم تجدها في البريد الوارد، فابحث عنها في مجلد الرسائل غير المرغوب فيها.</p></details>
-      <details><summary><span>لماذا تطلبون بريدي؟ وهل يجب استخدام التطبيق يوميًا؟</span></summary><p class="ans">تشترط قوقل وجود مختبرين قبل نشر التطبيق، ويجب أن يبقى المختبر منضمًا <bdi>14</bdi> يومًا. نستخدم بريدك لإرسال الإضافة ولإضافتك إلى تجربة التطبيق فقط. ولا يلزم استخدام التطبيق يوميًا، بل البقاء منضمًا.</p></details>
+      <details><summary><span>لماذا تطلبون بريدي؟ وهل يجب استخدام التطبيق يوميًا؟</span></summary><p class="ans">تشترط قوقل وجود مختبرين قبل نشر التطبيق. نستخدم بريدك لإرسال الإضافة ولإضافتك إلى تجربة التطبيق فقط. وبعد الانضمام ثبّت التطبيق وابقَ منضمًا <bdi>14</bdi> يومًا متتالية، ولا يلزم استخدامه يوميًا، لكن افتحه بين حين وآخر وأرسل لنا ملاحظاتك.</p></details>
       <details><summary><span>هل تكتب الإضافة آيات أو أذكارًا؟</span></summary><p class="ans">لا. هي قوالب تصميم، ليس فيها مصحف ولا نصوص أذكار. تُلصق الآية من مصدر موثق وتُراجع قبل النشر، ولا تغني الإضافة عن مراجعة متخصص.</p></details>
       <details><summary><span>ما الذي لم تختبروه بعد؟</span></summary><p class="ans">اختُبرت القوالب على <bdi>Chrome</bdi> فقط، ولم تُختبر على <bdi>Safari</bdi> و<bdi>Firefox</bdi> ولا على أجهزة حقيقية. الإصدار الحالي <bdi>1.2.1</bdi>.</p></details>
     </div>
@@ -780,7 +766,7 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
     <h2 id="pvT" class="rv">خصوصيتك</h2>
     <ul class="priv rv">
       <li><span>يمكنك طلب حذف بريدك برسالة خاصة على انستقرام في أي وقت.</span></li>
-      <li><span>يتم التسجيل عبر نموذج <bdi>Google</bdi>، وتتم إضافتك إلى اختبار <bdi>Google Play</bdi> عبر <bdi>Google</bdi>، وتخضع بياناتك لديها لسياستها.</span></li>
+      <li><span>يُحفظ بريدك في جدول خاص بنا لدى <bdi>Google</bdi>، وتتم إضافتك إلى اختبار <bdi>Google Play</bdi> عبر <bdi>Google</bdi>، وتخضع بياناتك لديها لسياستها.</span></li>
       <!-- تحقق قبل النشر: «بلا كوكيز» على الرابط الحي بعد النشر (انظر ملاحظات-داخلية.md) -->
       <li><span>هذه الصفحة بلا أدوات تحليل ولا إعلانات ولا ملفات تعريف ارتباط.</span></li>
     </ul>
