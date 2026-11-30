@@ -500,7 +500,7 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
   <div class="wrap">
     <a class="brand" href="#main" aria-label="سكينة، أول الصفحة"><img src="assets/icon-96.webp" width="36" height="36" alt=""><span>سكينة</span></a>
     <nav class="menu" aria-label="أقسام الصفحة">
-      <a href="#outputs">المخرجات</a><a href="#receive">الاستلام</a><a href="#app">التطبيق</a><a href="#req">المتطلبات</a><a href="#faq">الأسئلة</a>
+      <a href="#outputs">المخرجات</a><a href="#receive">طريقة الاستخدام</a><a href="#app">التطبيق</a><a href="#req">المتطلبات</a><a href="#faq">الأسئلة</a>
     </nav>
     <a class="btn btn-gold btn-sm" href="#register"><span class="lbl">سجّل بريدك</span></a>
   </div>
@@ -514,9 +514,9 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
     <div class="hero-copy">
       <p class="eyebrow"><i></i><span>إضافة على <bdi>Claude Code</bdi> · من <bdi>iconReem</bdi></span></p>
       <h1>تصاميم إسلامية بهوية <em>سكينة</em>، من محادثة مع <bdi>Claude</bdi></h1>
-      <p class="lead"><span class="l-short">صفحات وبطاقات وكاروسيل وريلز بهوية جاهزة.</span><span class="l-long">إضافة تعلّم <bdi>Claude</bdi> ثيم سكينة وقواعد المحتوى الديني، فيصمّم صفحات هبوط وبطاقات وكاروسيل وريلز بخط عربي واضح وتباين مقروء. الاستلام بلا تسجيل، والتسجيل لتجربة تطبيق سكينة على أندرويد ومساعدة إخوانك المسلمين.</span></p>
+      <p class="lead"><span class="l-short">صفحات وبطاقات وكاروسيل وريلز بهوية جاهزة.</span><span class="l-long">إضافة تعلّم <bdi>Claude</bdi> ثيم سكينة وقواعد المحتوى الديني، فيصمّم صفحات هبوط وبطاقات وكاروسيل وريلز بخط عربي واضح وتباين مقروء. سجّل بريدك لتصلك الإضافة، وساعد إخوانك المسلمين بتجربة تطبيق سكينة على أندرويد.</span></p>
       <div class="cta-row">
-        <a class="btn btn-gold btn-lg" href="#register"><span class="lbl">سجّل بريدك وجرّب التطبيق</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <a class="btn btn-gold btn-lg" href="#register"><span class="lbl">سجّل بريدك واستلم الإضافة</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         <a class="more" href="#outputs"><span>شاهد المخرجات</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
       </div>
       <p class="req-line"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg><span>تحتاج <bdi>Claude Code</bdi> واشتراكًا مدفوعًا · التطبيق لأندرويد فقط</span></p>
@@ -570,8 +570,7 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
           <p class="msg" id="emailMsg" aria-live="polite"></p>
           <button class="btn btn-gold btn-lg" type="submit" id="regBtn"><span class="lbl">أرسل بريدي واستلم الإضافة</span></button>
           <p class="pending-note" id="regPending" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16v.1"/></svg><span>المعرّف المؤقت <code></code> لم يُستبدل بعد.</span></p>
-          <p class="priv-line">نستخدم بريدك لإضافتك إلى تجربة التطبيق فقط، ولا يُباع، ولا يُشارك إلا مع <bdi>Google</bdi> (النموذج واختبار <bdi>Play</bdi>).</p>
-          <p class="alt-line">الإضافة متاحة أيضًا من <a href="#receive">قسم الاستلام</a> مباشرة بلا تسجيل.</p>
+          <p class="priv-line">نستخدم بريدك لإرسال الإضافة وإضافتك إلى تجربة التطبيق فقط، ولا يُباع، ولا يُشارك إلا مع <bdi>Google</bdi> لإضافتك إلى اختبار <bdi>Play</bdi>.</p>
         </form>
         <div class="ok" id="regOk" tabindex="-1" hidden>
           <div class="ok-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
@@ -673,25 +672,10 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
 <!-- ================= الاستلام ================= -->
 <section class="sec" id="receive" aria-labelledby="getT">
   <div class="wrap">
-    <p class="kicker rv">استلام الإضافة</p>
-    <h2 id="getT" class="rv">استلم الإضافة بلا تسجيل</h2>
-    <p class="sec-lead rv">الاستلام غير مشروط بالتسجيل. اختر الطريقة الأنسب، ثم ركّب الإضافة على جهازك عبر <bdi>Claude Code</bdi>.</p>
-    <div class="get">
-      <article class="gc rv">
-        <span class="tag">الطريق <bdi>1</bdi></span>
-        <h3>من قناة التلغرام</h3>
-        <p>ننشر في القناة رابط الإضافة وجديد التطبيق.</p>
-        <a class="btn btn-tg" href="https://t.me/IconReem" target="_blank" rel="noopener noreferrer"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11.2l5.4 2L10 19l3-3.2 4.6 3.6z"/></svg><span>افتح قناة التلغرام</span><span class="sr-only">(يفتح في صفحة جديدة)</span></a>
-      </article>
-      <article class="gc rv" style="--d:.06s">
-        <span class="tag">الطريق <bdi>2</bdi></span>
-        <h3>تنزيل مباشر من <bdi>GitHub</bdi></h3>
-        <p>ملف <bdi>ZIP</bdi> بحجم نحو <bdi>4</bdi> ميغابايت، بلا حساب.</p>
-        <a class="btn btn-gold" href="https://github.com/reemalfadly/sakinah-skill/archive/refs/heads/main.zip" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>نزّل الملف</span><span class="sr-only">(تنزيل ملف ZIP)</span></a>
-        <p class="repo">لمن أراد الاطلاع على الشيفرة: <a href="https://github.com/reemalfadly/sakinah-skill" target="_blank" rel="noopener noreferrer">مستودع الإضافة على <bdi>GitHub</bdi><span class="sr-only">(يفتح في صفحة جديدة)</span></a></p>
-      </article>
-    </div>
-    <p class="diff rv"><b>ما الفرق؟</b> في تلغرام تجد الإضافة مع تحديثات القناة، وعلى <bdi>GitHub</bdi> تنزّلها مباشرة بلا حساب.</p>
+    <p class="kicker rv">طريقة الاستخدام</p>
+    <h2 id="getT" class="rv">سجّل بريدك، وتصلك الإضافة فورًا</h2>
+    <p class="sec-lead rv">تصلك الإضافة على بريدك بعد التسجيل مباشرة، ثم تركّبها على جهازك عبر <bdi>Claude Code</bdi> بهذه الخطوات.</p>
+    <div class="rv" style="margin:0 0 28px;display:flex"><a class="btn btn-gold" style="width:auto" href="#register"><span class="lbl">سجّل بريدك واستلم الإضافة</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
 
     <div class="how">
       <ol class="steps">
@@ -782,8 +766,8 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
     <h2 id="faqT" class="rv">أسئلة قصيرة وأجوبتها</h2>
     <div class="faq rv">
       <details><summary><span>ما الذي أحتاجه لتشغيل الإضافة؟</span></summary><p class="ans"><bdi>Claude Code</bdi> واشتراك <bdi>Claude</bdi> مدفوع. وبحسب توثيق <bdi>Anthropic</bdi>، الباقة المجانية في <bdi>claude.ai</bdi> لا تشمل <bdi>Claude Code</bdi>.</p></details>
-      <details><summary><span>هل يجب أن أسجّل لأحصل على الإضافة؟</span></summary><p class="ans">لا. تستلمها من قناة التلغرام أو من <bdi>GitHub</bdi> بلا تسجيل. والتسجيل لتجربة تطبيق سكينة ومساعدتنا في نشره.</p></details>
-      <details><summary><span>لماذا تطلبون بريدي؟ وهل يجب استخدام التطبيق يوميًا؟</span></summary><p class="ans">تشترط قوقل وجود مختبرين قبل نشر التطبيق، ويجب أن يبقى المختبر منضمًا <bdi>14</bdi> يومًا. نستخدم بريدك لإضافتك إلى تجربة التطبيق فقط. ولا يلزم استخدام التطبيق يوميًا، بل البقاء منضمًا.</p></details>
+      <details><summary><span>كيف أحصل على الإضافة؟</span></summary><p class="ans">سجّل بريدك في هذه الصفحة، فتصلك رسالة فيها الإضافة وطريقة تثبيتها فورًا. وإن لم تجدها في البريد الوارد، فابحث عنها في مجلد الرسائل غير المرغوب فيها.</p></details>
+      <details><summary><span>لماذا تطلبون بريدي؟ وهل يجب استخدام التطبيق يوميًا؟</span></summary><p class="ans">تشترط قوقل وجود مختبرين قبل نشر التطبيق، ويجب أن يبقى المختبر منضمًا <bdi>14</bdi> يومًا. نستخدم بريدك لإرسال الإضافة ولإضافتك إلى تجربة التطبيق فقط. ولا يلزم استخدام التطبيق يوميًا، بل البقاء منضمًا.</p></details>
       <details><summary><span>هل تكتب الإضافة آيات أو أذكارًا؟</span></summary><p class="ans">لا. هي قوالب تصميم، ليس فيها مصحف ولا نصوص أذكار. تُلصق الآية من مصدر موثق وتُراجع قبل النشر، ولا تغني الإضافة عن مراجعة متخصص.</p></details>
       <details><summary><span>ما الذي لم تختبروه بعد؟</span></summary><p class="ans">اختُبرت القوالب على <bdi>Chrome</bdi> فقط، ولم تُختبر على <bdi>Safari</bdi> و<bdi>Firefox</bdi> ولا على أجهزة حقيقية. الإصدار الحالي <bdi>1.2.1</bdi>.</p></details>
     </div>
@@ -812,9 +796,9 @@ details .ans{padding:0 var(--s5) var(--s4);color:var(--ink-2);text-wrap:pretty}
       <svg class="burner" viewBox="0 0 400 520"><use href="#burner"/></svg>
     </div>
     <h2 id="finalT">ساعدنا بتجربة التطبيق</h2>
-    <p class="sub">سجّل بريدك وجرّب تطبيق سكينة على أندرويد. وتبقى الإضافة متاحة لك في تلغرام وعلى <bdi>GitHub</bdi> بلا تسجيل.</p>
+    <p class="sub">سجّل بريدك لتصلك الإضافة، وجرّب تطبيق سكينة على أندرويد.</p>
     <div class="cta-box">
-      <a class="btn btn-gold btn-lg" href="#register"><span class="lbl">سجّل بريدك وجرّب التطبيق</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="btn btn-gold btn-lg" href="#register"><span class="lbl">سجّل بريدك واستلم الإضافة</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     </div>
   </section>
 </div>
